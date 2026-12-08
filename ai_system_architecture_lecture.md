@@ -2,8 +2,7 @@
 
 > **対象読者**: AIを日常的に使っているが、内部の仕組みは詳しくない方  
 > **目的**: 「なぜAIは指示通りに動かないことがあるのか」を構造的に理解し、より効果的な使い方を身につける  
-> **前提知識**: ChatGPT、Claude、Gemini等のAIチャットを使った経験があること  
-> **推奨**: [Vibe codingで始めるDeep Learning](https://eijwat.github.io/Deep-Learning-with-Vibecoding/)を試しておくと、本稿の議論がより実感を持って読める
+> **前提知識**: ChatGPT、Claude、Gemini等のAIチャットを使った経験があること。Vibe coding（AIに自然言語で指示してコードを書かせる開発スタイル）の基礎知識があること
 
 ---
 
