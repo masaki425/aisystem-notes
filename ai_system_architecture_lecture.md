@@ -3036,7 +3036,6 @@ LLMがステートレスであること——これはアーキテクチャの�
 ### Vibe Coding
 
 - Andrej Karpathy, "Vibe coding" に関する X(Twitter) 投稿 (2025年2月)
-- 渡部匡己, "Vibe codingで始めるDeep Learning" (https://eijwat.github.io/Deep-Learning-with-Vibecoding/) — 本稿の推奨前提読書
 
 ### 反復的開発と科学的方法
 
