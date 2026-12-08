@@ -24,6 +24,12 @@ CHAPTERS = [
     ("conclusion", "おわりに・用語集・参考文献", "## おわりに", None),
 ]
 
+# 全ページ冒頭に出す注意書き。改訂版を公開したら消す。
+NOTICE = """<aside role="note" style="background:var(--blockquote-bg);border-left:4px solid var(--blockquote-border);padding:1em 1.2em;margin:0 0 2em;border-radius:4px;font-size:0.92em;line-height:1.8;">
+      <strong>この資料について（2026年12月追記）</strong><br>
+      本稿は2026年3月時点、Claude Opus 4.6 の頃の情報をもとに書かれています。前半（第1〜5章）で扱う原理は現在も有効ですが、後半（第6〜9章）の機能説明とツール比較は現状と異なる箇所が多くあります。また、Hooks の実行例には誤りがあり、書かれている通りに設定しても動作を止められません。全面改訂版を準備中です。
+    </aside>"""
+
 NAV_ITEMS = [
     ("index.html", "本稿の位置づけ", ""),
     ("chapter0.html", "はじめに", ""),
@@ -645,6 +651,7 @@ def make_page(slug, title, body_html, active_slug):
     </div>
   </nav>
   <main>
+    {NOTICE}
     {body_html}
     <div class="page-nav">
       {prev_link}
